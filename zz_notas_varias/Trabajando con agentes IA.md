@@ -304,6 +304,8 @@ La IA es un campo que evoluciona muy muy rápidamente; y los nombres cambian a m
 - Sonnet
 - Haiku
 
+[Anthropic models](https://www.anthropic.com/news/models)
+
 ### OpenAI (GPT):
 - (Astra)
 - Sol
