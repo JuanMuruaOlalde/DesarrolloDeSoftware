@@ -223,6 +223,12 @@ Además, tener en cuenta que las IAs actuales, fueraparte de su ventana de conte
 
 En ese sentido, cuando veamos algo importante/útil a lo largo del trabajo, es recomendable decirle explícitamente a la IA que lo recuerde para futuras ocasiones. O, si se ve oportuno, decirle que lo exporte a una `Skill` formal, para poderlo aplicar/revisar/adaptar/exportar/reutilizar en otros contextos.
 
+Nota:
+
+Es conveniente organizar los trabajos con tareas separadas para hacer algo y para revisar lo hecho.
+
+>Estos dos tipos de tareas no deben compartir una misma ventana de contexto. Es decir, encargaremos a un agente/subagente el hacer algo y a un subagente diferente el revisar lo hecho. (O, si estamos trabajando manualmente, haremos algo en una sesión y revisaremos lo hecho en otra sesión diferente.)
+
 Aviso:
 
 Los `Plugins` que se buscan y obtienen desde diversas fuentes. Pueden incluir tres cosas dentro de ellos:
