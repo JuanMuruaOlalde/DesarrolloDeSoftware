@@ -197,13 +197,14 @@ Las vías ("surfaces") a través de las que se puede usar:
 
 ## Unas notas de uso
 
+Nota:
+
 Es realmente importante **tener claro en todo momento a qué recursos y herramientas tiene acceso un agente IA cuando le encargamos un trabajo**. En caso de duda, ¡preguntar a la propia IA! (en el mismo contexto que vamos a utilizar para encargarle el trabajo).
 
- > Obviamente, de todas las herramientas a su disposición, un agente IA solo podrá utilizar las que le habilitemos nosotros para el encargo concreto que le estamos dando.
+ > De todas las herramientas a su disposición, un agente IA solo podrá utilizar las que le habilitemos nosotros para el encargo concreto que le estamos dando.
 >
-> Aunque, por otro lado, no perder de vista que ciertas herramientas ya están habilitadas por defecto según cada modalidad de trabajo que el proveedor haya definido.
+> Pero hay que tener presente que ciertas herramientas ya están habilitadas por defecto, según cada modalidad de trabajo que el proveedor haya definido.
 
-Nota:
 
 Las formas de control y las herramientas. Algunos proveedores las hacen más explícitas. Y otros proveedors tienden a esconderlas detrás de prolijas configuraciones.
 
@@ -211,32 +212,40 @@ Nota:
 
 La forma de definir agentes (agents) o habilidades (skills) es muy similar en todos los entornos agénticos.
 
-La diferencia está en cómo se usan:
-- Un *agente* o *subagente* se inicia con una ventana de contexto limpia (es decir solo conoce aquello que le pase quien lo invoque). Realiza una tarea concreta y termina, devolviendo un resultado a quien lo ha invocado.
-- Una *habilidad* se inicia dentro de un agente o subagente, dentro de la ventana de contexto de este (es decir, con todo el conocimento previo). Para permitir a ese agente realizar una tarea concreta, dentro del trabajo que esté haciendo.
+Ambos son formas de dar instrucciones, pero la diferencia está en cómo se usan:
 
-Antaño ha... (es decir, hace unos meses... ;-) se solian utilizar `Agents` y  `Skills`. Esto era debido a que las ventanas de contexto era muy pequeñas y era necesario compartimentalizar las tareas en diversas ejecuciones separadas (diversos agentes separados).
+- Un **agente** o **subagente** se inicia de forma independiente, con una ventana de contexto limpia; (es decir solo conoce aquello que le pase quien lo invoque). Realiza una tarea concreta y termina, devolviendo el resultado a quien lo ha invocado.
 
-Pero hoy en día (Diciembre 2026) se tiende a utilizar un solo `Agent` (con una ventana de contexto grande) usando variadas `Skills`para realizar todas las tareas (sin delegarlas en subagentes). Así se evita la sobrecarga de orquestar/coordinar varios agentes y de transmitir/recibir encargos y resultados entre ellos.
+- Una **habilidad** se inicia dentro de un agente o subagente, dentro de la ventana de contexto ya existente; (es decir, con todo el conocimento previo). Son instrucciones explícitas para realizar una tarea concreta, dentro del trabajo que esté haciendo.
 
-Además, tener en cuenta que las IAs actuales, fueraparte de su ventana de contexto, tienen también memoria y una gestión de conocimiento que les permite ir siendo cada vez más "listas" en los trabajos que les vamos encargando. Es decir, van adquiriendo "skills" por su cuenta.
+Antaño ha... (es decir, hace unos meses... ;-) se solian utilizar múltiples agentes. Debido a que las ventanas de contexto era muy pequeñas, era necesario compartimentalizar cada tarea en su propia ejecución separada (diversos agentes separados).
 
-En ese sentido, cuando veamos algo importante/útil a lo largo del trabajo, es recomendable decirle explícitamente a la IA que lo recuerde para futuras ocasiones. O, si se ve oportuno, decirle que lo exporte a una `Skill` formal, para poderlo aplicar/revisar/adaptar/exportar/reutilizar en otros contextos.
+Pero hoy en día (Diciembre 2026) se tiende a utilizar un solo agente (con una ventana de contexto grande) usando variadas habilidades (skills) para realizar todas las tareas dentro de un mismo contexto, sin delegarlas en subagentes. Así se evita la sobrecarga de orquestar/coordinar varios agentes y de transmitir/recibir encargos y resultados entre ellos.
 
 Nota:
 
-Es conveniente organizar los trabajos con tareas separadas para hacer algo y para revisar lo hecho.
+Aún con las ventanas de contexto grandes, sigue siendo conveniente separar:
+- la tarea para hacer algo
+- de la tarea para revisar ese algo una vez hecho.
 
->Estos dos tipos de tareas no deben compartir una misma ventana de contexto. Es decir, encargaremos a un agente/subagente el hacer algo y a un subagente diferente el revisar lo hecho. (O, si estamos trabajando manualmente, haremos algo en una sesión y revisaremos lo hecho en otra sesión diferente.)
+Estos dos tipos de tareas no deben compartir una misma ventana de contexto.
+
+> Es decir, encargaremos a un agente/subagente el hacer algo y a un subagente diferente el revisar lo realizado. (O, si estamos trabajando manualmente, haremos algo en una sesión y revisaremos lo hecho en otra sesión diferente.)
+
+Nota:
+
+Las IAs actuales, fueraparte de su ventana de contexto, tienen también archivos de memoria y una gestión de conocimiento que les permite ir siendo cada vez más "listas" en los trabajos que les vamos encargando. Es decir, van adquiriendo "skills" por su cuenta.
+
+En ese sentido, cuando veamos algo importante/útil a lo largo del trabajo, es recomendable decirle expresamente a la IA que lo recuerde. O, si se ve oportuno, decirle a la IA que lo exporte a una `Skill` formal, para poderlo aplicar/revisar/adaptar/exportar/reutilizar en otros contextos.
 
 Aviso:
 
-Los `Plugins` que se buscan y obtienen desde diversas fuentes. Pueden incluir tres cosas dentro de ellos:
+Los `Plugins` son "habilidades empaquetadas" y pueden incluir variados tipos de cosas dentro de ellos:
 - **Conectores MCP**: para usar aplicaciones instaladas en el equipo.
 - **Skills**: instrucciones específicas para ciertas tareas, junto con una indicación de cuándo y cómo usar cada `Skill`.
 - **Scripts ejecutables** y **documentos consultables**, para ayudar a los `Skill` a realizar su tareas.
 
-Cuando se instale un Plugin de terceros. Es muy importante estudiar siempre su contenido antes de activarlo.
+Cuando se instale un Plugin de terceros que hayamos descargado. Es muy importante estudiar siempre su contenido antes de activarlo. No fiarse ciegamente de lo que dice su descripción general.
 
 ## Algunos entornos agénticos generales
 
