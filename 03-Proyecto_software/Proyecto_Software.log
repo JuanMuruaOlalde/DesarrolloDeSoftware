@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2023.7.13)  28 NOV 2024 09:53
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2023.7.13)  14 MAR 2025 09:18
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -969,9 +969,9 @@ Overfull \hbox (12.88734pt too wide) in paragraph at lines 918--919
 \OT1/cmr/m/n/12 DeAr-ticu-loSe-gun-Pro-vee-dorX, Co-di-go-DeAr-ticu-loE-nAl-ma-ce-nIn-ter-me-dio, Co-
  []
 
-LaTeX Info: Redefining \. on input line 933.
-LaTeX Info: Redefining \% on input line 933.
-Package cleveref Info: loaded `spanish' language definitions on input line 933.
+LaTeX Info: Redefining \. on input line 939.
+LaTeX Info: Redefining \% on input line 939.
+Package cleveref Info: loaded `spanish' language definitions on input line 939.
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -980,9 +980,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [37]
-LaTeX Info: Redefining \. on input line 955.
-LaTeX Info: Redefining \% on input line 955.
-Package cleveref Info: loaded `spanish' language definitions on input line 955.
+LaTeX Info: Redefining \. on input line 957.
+LaTeX Info: Redefining \% on input line 957.
+Package cleveref Info: loaded `spanish' language definitions on input line 957.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -992,9 +992,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [38]
-LaTeX Info: Redefining \. on input line 980.
-LaTeX Info: Redefining \% on input line 980.
-Package cleveref Info: loaded `spanish' language definitions on input line 980.
+LaTeX Info: Redefining \. on input line 983.
+LaTeX Info: Redefining \% on input line 983.
+Package cleveref Info: loaded `spanish' language definitions on input line 983.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1004,9 +1004,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [39]
-LaTeX Info: Redefining \. on input line 1005.
-LaTeX Info: Redefining \% on input line 1005.
-Package cleveref Info: loaded `spanish' language definitions on input line 1005.
+LaTeX Info: Redefining \. on input line 1003.
+LaTeX Info: Redefining \% on input line 1003.
+Package cleveref Info: loaded `spanish' language definitions on input line 1003.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1016,23 +1016,23 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [40]
-Underfull \hbox (badness 1270) in paragraph at lines 1035--1039
+Underfull \hbox (badness 1270) in paragraph at lines 1041--1045
 []|\OT1/cmr/m/n/12 Como ca-je-ro, ne-ce-si-to iden-ti-fi-car al
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1050--1054
+Underfull \hbox (badness 10000) in paragraph at lines 1056--1060
 
  []
 
 
-Overfull \hbox (19.54723pt too wide) in alignment at lines 1030--1061
+Overfull \hbox (19.54723pt too wide) in alignment at lines 1036--1067
  [] [] 
  []
 
-LaTeX Info: Redefining \. on input line 1061.
-LaTeX Info: Redefining \% on input line 1061.
-Package cleveref Info: loaded `spanish' language definitions on input line 1061.
+LaTeX Info: Redefining \. on input line 1067.
+LaTeX Info: Redefining \% on input line 1067.
+Package cleveref Info: loaded `spanish' language definitions on input line 1067.
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1041,9 +1041,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [41]
-LaTeX Info: Redefining \. on input line 1071.
-LaTeX Info: Redefining \% on input line 1071.
-Package cleveref Info: loaded `spanish' language definitions on input line 1071.
+LaTeX Info: Redefining \. on input line 1077.
+LaTeX Info: Redefining \% on input line 1077.
+Package cleveref Info: loaded `spanish' language definitions on input line 1077.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1053,9 +1053,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [42]
-LaTeX Info: Redefining \. on input line 1100.
-LaTeX Info: Redefining \% on input line 1100.
-Package cleveref Info: loaded `spanish' language definitions on input line 1100.
+LaTeX Info: Redefining \. on input line 1106.
+LaTeX Info: Redefining \% on input line 1106.
+Package cleveref Info: loaded `spanish' language definitions on input line 1106.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1065,9 +1065,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [43]
-LaTeX Info: Redefining \. on input line 1115.
-LaTeX Info: Redefining \% on input line 1115.
-Package cleveref Info: loaded `spanish' language definitions on input line 1115.
+LaTeX Info: Redefining \. on input line 1121.
+LaTeX Info: Redefining \% on input line 1121.
+Package cleveref Info: loaded `spanish' language definitions on input line 1121.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1077,9 +1077,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [44]
-LaTeX Info: Redefining \. on input line 1158.
-LaTeX Info: Redefining \% on input line 1158.
-Package cleveref Info: loaded `spanish' language definitions on input line 1158.
+LaTeX Info: Redefining \. on input line 1164.
+LaTeX Info: Redefining \% on input line 1164.
+Package cleveref Info: loaded `spanish' language definitions on input line 1164.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1089,9 +1089,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [45]
-LaTeX Info: Redefining \. on input line 1195.
-LaTeX Info: Redefining \% on input line 1195.
-Package cleveref Info: loaded `spanish' language definitions on input line 1195.
+LaTeX Info: Redefining \. on input line 1201.
+LaTeX Info: Redefining \% on input line 1201.
+Package cleveref Info: loaded `spanish' language definitions on input line 1201.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1101,9 +1101,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [46]
-LaTeX Info: Redefining \. on input line 1203.
-LaTeX Info: Redefining \% on input line 1203.
-Package cleveref Info: loaded `spanish' language definitions on input line 1203.
+LaTeX Info: Redefining \. on input line 1209.
+LaTeX Info: Redefining \% on input line 1209.
+Package cleveref Info: loaded `spanish' language definitions on input line 1209.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1117,9 +1117,9 @@ Cap\'{\i }tulo 5.
 [48
 
 ]
-LaTeX Info: Redefining \. on input line 1218.
-LaTeX Info: Redefining \% on input line 1218.
-Package cleveref Info: loaded `spanish' language definitions on input line 1218.
+LaTeX Info: Redefining \. on input line 1224.
+LaTeX Info: Redefining \% on input line 1224.
+Package cleveref Info: loaded `spanish' language definitions on input line 1224.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1133,109 +1133,119 @@ Cap\'{\i }tulo 6.
 <./imagenes/portada-DomainDrivenDesign-EricEvans.jpg, id=909, 329.23pt x 446.66875pt>
 File: ./imagenes/portada-DomainDrivenDesign-EricEvans.jpg Graphic file (type jpg)
 <use ./imagenes/portada-DomainDrivenDesign-EricEvans.jpg>
-Package pdftex.def Info: ./imagenes/portada-DomainDrivenDesign-EricEvans.jpg  used on input line 1227.
+Package pdftex.def Info: ./imagenes/portada-DomainDrivenDesign-EricEvans.jpg  used on input line 1233.
 (pdftex.def)             Requested size: 113.81102pt x 154.40758pt.
 
-Overfull \hbox (39.904pt too wide) in paragraph at lines 1229--1230
+Overfull \hbox (39.904pt too wide) in paragraph at lines 1235--1236
 []\OT1/cmr/m/n/12 Un re-su-men del li-bro: [][]$\OT1/pcr/m/n/12 https : / / www . domainlanguage . com / ddd / reference/$[][]\OT1/cmr/m/n/12 .
  []
 
 <./imagenes/portada-LearningDomainDrivenDesign-Vlad Khononov.jpg, id=911, 244.915pt x 321.2pt>
 File: ./imagenes/portada-LearningDomainDrivenDesign-Vlad Khononov.jpg Graphic file (type jpg)
 <use ./imagenes/portada-LearningDomainDrivenDesign-Vlad Khononov.jpg>
-Package pdftex.def Info: ./imagenes/portada-LearningDomainDrivenDesign-Vlad Khononov.jpg  used on input line 1233.
+Package pdftex.def Info: ./imagenes/portada-LearningDomainDrivenDesign-Vlad Khononov.jpg  used on input line 1239.
 (pdftex.def)             Requested size: 113.81102pt x 149.25844pt.
 [50
 
  <./imagenes/portada-DomainDrivenDesign-EricEvans.jpg>]
-<./imagenes/portada-CleanCode-RobertCMartin.jpg, id=916, 292.09125pt x 386.44376pt>
+<./imagenes/portada-ModernSoftwareEngineering-DavidFarley.jpg, id=916, 153.57375pt x 190.46156pt>
+File: ./imagenes/portada-ModernSoftwareEngineering-DavidFarley.jpg Graphic file (type jpg)
+<use ./imagenes/portada-ModernSoftwareEngineering-DavidFarley.jpg>
+Package pdftex.def Info: ./imagenes/portada-ModernSoftwareEngineering-DavidFarley.jpg  used on input line 1243.
+(pdftex.def)             Requested size: 113.81102pt x 141.14857pt.
+<./imagenes/portada-CleanCode-RobertCMartin.jpg, id=917, 292.09125pt x 386.44376pt>
 File: ./imagenes/portada-CleanCode-RobertCMartin.jpg Graphic file (type jpg)
 <use ./imagenes/portada-CleanCode-RobertCMartin.jpg>
-Package pdftex.def Info: ./imagenes/portada-CleanCode-RobertCMartin.jpg  used on input line 1239.
+Package pdftex.def Info: ./imagenes/portada-CleanCode-RobertCMartin.jpg  used on input line 1249.
 (pdftex.def)             Requested size: 113.81102pt x 150.57683pt.
-<./imagenes/portada-CleanArchitecture-RoberCMartin.jpg, id=917, 296.10625pt x 386.44376pt>
+LaTeX Info: Redefining \. on input line 1252.
+LaTeX Info: Redefining \% on input line 1252.
+Package cleveref Info: loaded `spanish' language definitions on input line 1252.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[51 <./imagenes/portada-LearningDomainDrivenDesign-Vlad Khononov.jpg> <./imagenes/portada-ModernSoftwareEngineering-DavidFarley.jpg> <./imagenes/portada-CleanCode-RobertCMartin.jpg>]
+<./imagenes/portada-CleanArchitecture-RoberCMartin.jpg, id=922, 296.10625pt x 386.44376pt>
 File: ./imagenes/portada-CleanArchitecture-RoberCMartin.jpg Graphic file (type jpg)
 <use ./imagenes/portada-CleanArchitecture-RoberCMartin.jpg>
-Package pdftex.def Info: ./imagenes/portada-CleanArchitecture-RoberCMartin.jpg  used on input line 1245.
+Package pdftex.def Info: ./imagenes/portada-CleanArchitecture-RoberCMartin.jpg  used on input line 1255.
 (pdftex.def)             Requested size: 113.81102pt x 148.53069pt.
 
-Overfull \hbox (10.41779pt too wide) in paragraph at lines 1247--1248
+Overfull \hbox (10.41779pt too wide) in paragraph at lines 1257--1258
 []\OT1/cmr/m/n/12 ``Refactoring: Im-pro-ving the De-sign of Exis-ting Co-de'' - Mar-tin Fow-ler - Addison-
  []
 
-LaTeX Info: Redefining \. on input line 1248.
-LaTeX Info: Redefining \% on input line 1248.
-Package cleveref Info: loaded `spanish' language definitions on input line 1248.
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 13.59999pt, for example:
-(fancyhdr)                \setlength{\headheight}{13.59999pt}.
-(fancyhdr)                You might also make \topmargin smaller to compensate:
-(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
-
-[51 <./imagenes/portada-LearningDomainDrivenDesign-Vlad Khononov.jpg> <./imagenes/portada-CleanCode-RobertCMartin.jpg> <./imagenes/portada-CleanArchitecture-RoberCMartin.jpg>]
-<./imagenes/portada-Refactoring-MartinFowler.jpg, id=922, 343.2825pt x 425.59pt>
+<./imagenes/portada-Refactoring-MartinFowler.jpg, id=923, 343.2825pt x 425.59pt>
 File: ./imagenes/portada-Refactoring-MartinFowler.jpg Graphic file (type jpg)
 <use ./imagenes/portada-Refactoring-MartinFowler.jpg>
-Package pdftex.def Info: ./imagenes/portada-Refactoring-MartinFowler.jpg  used on input line 1249.
+Package pdftex.def Info: ./imagenes/portada-Refactoring-MartinFowler.jpg  used on input line 1259.
 (pdftex.def)             Requested size: 113.81102pt x 141.09451pt.
-<./imagenes/portada-WorkingEffectiveyWithLegacyCode-MichaelCFeaters.jpg, id=923, 337.26pt x 446.66875pt>
+<./imagenes/portada-WorkingEffectiveyWithLegacyCode-MichaelCFeaters.jpg, id=924, 337.26pt x 446.66875pt>
 File: ./imagenes/portada-WorkingEffectiveyWithLegacyCode-MichaelCFeaters.jpg Graphic file (type jpg)
 <use ./imagenes/portada-WorkingEffectiveyWithLegacyCode-MichaelCFeaters.jpg>
-Package pdftex.def Info: ./imagenes/portada-WorkingEffectiveyWithLegacyCode-MichaelCFeaters.jpg  used on input line 1253.
+Package pdftex.def Info: ./imagenes/portada-WorkingEffectiveyWithLegacyCode-MichaelCFeaters.jpg  used on input line 1263.
 (pdftex.def)             Requested size: 113.81102pt x 150.72716pt.
-<./imagenes/portada-TestDrivenDevelopment-KentBeck.jpg, id=924, 308.15125pt x 386.44376pt>
+LaTeX Info: Redefining \. on input line 1265.
+LaTeX Info: Redefining \% on input line 1265.
+Package cleveref Info: loaded `spanish' language definitions on input line 1265.
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[52 <./imagenes/portada-CleanArchitecture-RoberCMartin.jpg> <./imagenes/portada-Refactoring-MartinFowler.jpg>]
+<./imagenes/portada-UnitTesting-VladimirKhorikov.jpg, id=929, 156.585pt x 191.21437pt>
+File: ./imagenes/portada-UnitTesting-VladimirKhorikov.jpg Graphic file (type jpg)
+<use ./imagenes/portada-UnitTesting-VladimirKhorikov.jpg>
+Package pdftex.def Info: ./imagenes/portada-UnitTesting-VladimirKhorikov.jpg  used on input line 1267.
+(pdftex.def)             Requested size: 113.81102pt x 138.98428pt.
+<./imagenes/portada-TestDrivenDevelopment-KentBeck.jpg, id=930, 308.15125pt x 386.44376pt>
 File: ./imagenes/portada-TestDrivenDevelopment-KentBeck.jpg Graphic file (type jpg)
 <use ./imagenes/portada-TestDrivenDevelopment-KentBeck.jpg>
-Package pdftex.def Info: ./imagenes/portada-TestDrivenDevelopment-KentBeck.jpg  used on input line 1257.
+Package pdftex.def Info: ./imagenes/portada-TestDrivenDevelopment-KentBeck.jpg  used on input line 1271.
 (pdftex.def)             Requested size: 113.81102pt x 142.72249pt.
-LaTeX Info: Redefining \. on input line 1259.
-LaTeX Info: Redefining \% on input line 1259.
-Package cleveref Info: loaded `spanish' language definitions on input line 1259.
-
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 13.59999pt, for example:
-(fancyhdr)                \setlength{\headheight}{13.59999pt}.
-(fancyhdr)                You might also make \topmargin smaller to compensate:
-(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
-
-[52 <./imagenes/portada-Refactoring-MartinFowler.jpg> <./imagenes/portada-WorkingEffectiveyWithLegacyCode-MichaelCFeaters.jpg>]
-<./imagenes/portada-FiftyQuickIdeasToImproveYourUserStories-.jpg, id=929, 386.44376pt x 386.44376pt>
+<./imagenes/portada-FiftyQuickIdeasToImproveYourUserStories-.jpg, id=931, 386.44376pt x 386.44376pt>
 File: ./imagenes/portada-FiftyQuickIdeasToImproveYourUserStories-.jpg Graphic file (type jpg)
 <use ./imagenes/portada-FiftyQuickIdeasToImproveYourUserStories-.jpg>
-Package pdftex.def Info: ./imagenes/portada-FiftyQuickIdeasToImproveYourUserStories-.jpg  used on input line 1261.
+Package pdftex.def Info: ./imagenes/portada-FiftyQuickIdeasToImproveYourUserStories-.jpg  used on input line 1275.
 (pdftex.def)             Requested size: 71.13188pt x 71.13127pt.
-<./imagenes/portada-FiftyQuickIdeasToImproveYourTests-.jpg, id=930, 343.2825pt x 343.2825pt>
+LaTeX Info: Redefining \. on input line 1277.
+LaTeX Info: Redefining \% on input line 1277.
+Package cleveref Info: loaded `spanish' language definitions on input line 1277.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[53 <./imagenes/portada-WorkingEffectiveyWithLegacyCode-MichaelCFeaters.jpg> <./imagenes/portada-UnitTesting-VladimirKhorikov.jpg> <./imagenes/portada-TestDrivenDevelopment-KentBeck.jpg>]
+<./imagenes/portada-FiftyQuickIdeasToImproveYourTests-.jpg, id=936, 343.2825pt x 343.2825pt>
 File: ./imagenes/portada-FiftyQuickIdeasToImproveYourTests-.jpg Graphic file (type jpg)
 <use ./imagenes/portada-FiftyQuickIdeasToImproveYourTests-.jpg>
-Package pdftex.def Info: ./imagenes/portada-FiftyQuickIdeasToImproveYourTests-.jpg  used on input line 1265.
+Package pdftex.def Info: ./imagenes/portada-FiftyQuickIdeasToImproveYourTests-.jpg  used on input line 1279.
 (pdftex.def)             Requested size: 71.13188pt x 71.12764pt.
-<./imagenes/portada-MasteringReguarExpressions-JeffreyEFFriedl.jpg, id=931, 294.09875pt x 386.44376pt>
+<./imagenes/portada-MasteringReguarExpressions-JeffreyEFFriedl.jpg, id=937, 294.09875pt x 386.44376pt>
 File: ./imagenes/portada-MasteringReguarExpressions-JeffreyEFFriedl.jpg Graphic file (type jpg)
 <use ./imagenes/portada-MasteringReguarExpressions-JeffreyEFFriedl.jpg>
-Package pdftex.def Info: ./imagenes/portada-MasteringReguarExpressions-JeffreyEFFriedl.jpg  used on input line 1269.
+Package pdftex.def Info: ./imagenes/portada-MasteringReguarExpressions-JeffreyEFFriedl.jpg  used on input line 1283.
 (pdftex.def)             Requested size: 99.58464pt x 130.85254pt.
-LaTeX Info: Redefining \. on input line 1272.
-LaTeX Info: Redefining \% on input line 1272.
-Package cleveref Info: loaded `spanish' language definitions on input line 1272.
-
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 13.59999pt, for example:
-(fancyhdr)                \setlength{\headheight}{13.59999pt}.
-(fancyhdr)                You might also make \topmargin smaller to compensate:
-(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
-
-[53 <./imagenes/portada-TestDrivenDevelopment-KentBeck.jpg> <./imagenes/portada-FiftyQuickIdeasToImproveYourUserStories-.jpg> <./imagenes/portada-FiftyQuickIdeasToImproveYourTests-.jpg> <./imagenes/portada-MasteringReguarExpressions-JeffreyEFFriedl.jpg>]
-<./imagenes/portada-IloveLogs-JayKreps.jpg, id=936, 340.27126pt x 446.66875pt>
+<./imagenes/portada-IloveLogs-JayKreps.jpg, id=938, 340.27126pt x 446.66875pt>
 File: ./imagenes/portada-IloveLogs-JayKreps.jpg Graphic file (type jpg)
 <use ./imagenes/portada-IloveLogs-JayKreps.jpg>
-Package pdftex.def Info: ./imagenes/portada-IloveLogs-JayKreps.jpg  used on input line 1273.
+Package pdftex.def Info: ./imagenes/portada-IloveLogs-JayKreps.jpg  used on input line 1287.
 (pdftex.def)             Requested size: 99.58464pt x 130.72334pt.
-LaTeX Info: Redefining \. on input line 1292.
-LaTeX Info: Redefining \% on input line 1292.
-Package cleveref Info: loaded `spanish' language definitions on input line 1292.
+LaTeX Info: Redefining \. on input line 1296.
+LaTeX Info: Redefining \% on input line 1296.
+Package cleveref Info: loaded `spanish' language definitions on input line 1296.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1244,10 +1254,10 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
-[54 <./imagenes/portada-IloveLogs-JayKreps.jpg>]
-LaTeX Info: Redefining \. on input line 1314.
-LaTeX Info: Redefining \% on input line 1314.
-Package cleveref Info: loaded `spanish' language definitions on input line 1314.
+[54 <./imagenes/portada-FiftyQuickIdeasToImproveYourUserStories-.jpg> <./imagenes/portada-FiftyQuickIdeasToImproveYourTests-.jpg> <./imagenes/portada-MasteringReguarExpressions-JeffreyEFFriedl.jpg> <./imagenes/portada-IloveLogs-JayKreps.jpg>]
+LaTeX Info: Redefining \. on input line 1311.
+LaTeX Info: Redefining \% on input line 1311.
+Package cleveref Info: loaded `spanish' language definitions on input line 1311.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1257,9 +1267,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [55]
-LaTeX Info: Redefining \. on input line 1327.
-LaTeX Info: Redefining \% on input line 1327.
-Package cleveref Info: loaded `spanish' language definitions on input line 1327.
+LaTeX Info: Redefining \. on input line 1332.
+LaTeX Info: Redefining \% on input line 1332.
+Package cleveref Info: loaded `spanish' language definitions on input line 1332.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1269,33 +1279,10 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [56]
-Overfull \hbox (30.81679pt too wide) in paragraph at lines 1345--1346
-[]\OT1/cmr/m/n/12 Monolith De-com-po-si-tion Pat-terns - Sam New-man: [][]$\OT1/pcr/m/n/12 https : / / youtu . be / 9I9GdSQ1bbM$[][] 
- []
+LaTeX Info: Redefining \. on input line 1358.
+LaTeX Info: Redefining \% on input line 1358.
+Package cleveref Info: loaded `spanish' language definitions on input line 1358.
 
-
-Overfull \hbox (56.87135pt too wide) in paragraph at lines 1353--1354
-[]\OT1/cmr/m/n/12 The Log - Jay Kreps[][]$\OT1/pcr/m/n/12 https : / / engineering . linkedin . com / distributed-[]systems /
- []
-
-
-Overfull \hbox (118.70844pt too wide) in paragraph at lines 1353--1354
-\OT1/pcr/m/n/12 log-[]what-[]every-[]software-[]engineer-[]should-[]know-[]about-[]real-[]time-[]datas-[]unifying$[][] 
- []
-
-
-Overfull \hbox (22.4845pt too wide) in paragraph at lines 1368--1369
-[]\OT1/cmr/m/n/12 SFIAplus - IT skills fra-me-work: [][]$\OT1/pcr/m/n/12 https : / / www . bcs . org / develop-[]your-[]people /
- []
-
-
-Overfull \hbox (30.30847pt too wide) in paragraph at lines 1368--1369
-\OT1/pcr/m/n/12 develop-[]your-[]team-[]or-[]organisation / sfiaplus-[]it-[]skills-[]framework/$[][] 
- []
-
-LaTeX Info: Redefining \. on input line 1373.
-LaTeX Info: Redefining \% on input line 1373.
-Package cleveref Info: loaded `spanish' language definitions on input line 1373.
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1304,18 +1291,43 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [57]
-Overfull \hbox (31.95198pt too wide) in paragraph at lines 1374--1376
+Overfull \hbox (30.81679pt too wide) in paragraph at lines 1359--1360
+[]\OT1/cmr/m/n/12 Monolith De-com-po-si-tion Pat-terns - Sam New-man: [][]$\OT1/pcr/m/n/12 https : / / youtu . be / 9I9GdSQ1bbM$[][] 
+ []
+
+
+Overfull \hbox (56.87135pt too wide) in paragraph at lines 1367--1368
+[]\OT1/cmr/m/n/12 The Log - Jay Kreps[][]$\OT1/pcr/m/n/12 https : / / engineering . linkedin . com / distributed-[]systems /
+ []
+
+
+Overfull \hbox (118.70844pt too wide) in paragraph at lines 1367--1368
+\OT1/pcr/m/n/12 log-[]what-[]every-[]software-[]engineer-[]should-[]know-[]about-[]real-[]time-[]datas-[]unifying$[][] 
+ []
+
+
+Overfull \hbox (22.4845pt too wide) in paragraph at lines 1382--1383
+[]\OT1/cmr/m/n/12 SFIAplus - IT skills fra-me-work: [][]$\OT1/pcr/m/n/12 https : / / www . bcs . org / develop-[]your-[]people /
+ []
+
+
+Overfull \hbox (30.30847pt too wide) in paragraph at lines 1382--1383
+\OT1/pcr/m/n/12 develop-[]your-[]team-[]or-[]organisation / sfiaplus-[]it-[]skills-[]framework/$[][] 
+ []
+
+
+Overfull \hbox (31.95198pt too wide) in paragraph at lines 1388--1390
 \OT1/cmr/m/n/12 Wirth . J^^?urg Gutk-necht . [][]$\OT1/pcr/m/n/12 www . ethoberon . ethz . ch / WirthPubl / ProjectOberon .
  []
 
 
-Overfull \hbox (9.75426pt too wide) in paragraph at lines 1377--1378
+Overfull \hbox (9.75426pt too wide) in paragraph at lines 1391--1392
 []\OT1/cmr/m/n/12 ``The World's Best In-tro to TDD'', J.B.Rainsberger: [][]$\OT1/pcr/m/n/12 https : / / online-[]training .
  []
 
-LaTeX Info: Redefining \. on input line 1384.
-LaTeX Info: Redefining \% on input line 1384.
-Package cleveref Info: loaded `spanish' language definitions on input line 1384.
+LaTeX Info: Redefining \. on input line 1398.
+LaTeX Info: Redefining \% on input line 1398.
+Package cleveref Info: loaded `spanish' language definitions on input line 1398.
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1328,9 +1340,9 @@ Cap\'{\i }tulo 7.
 [59
 
 ]
-LaTeX Info: Redefining \. on input line 1427.
-LaTeX Info: Redefining \% on input line 1427.
-Package cleveref Info: loaded `spanish' language definitions on input line 1427.
+LaTeX Info: Redefining \. on input line 1441.
+LaTeX Info: Redefining \% on input line 1441.
+Package cleveref Info: loaded `spanish' language definitions on input line 1441.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1340,13 +1352,13 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [60]
-Overfull \hbox (12.90848pt too wide) in paragraph at lines 1430--1434
+Overfull \hbox (12.90848pt too wide) in paragraph at lines 1444--1448
 [][]$\OT1/pcr/m/n/12 https : / / docs . microsoft . com / es-[]es / visualstudio / msbuild / msbuild$[][] 
  []
 
-LaTeX Info: Redefining \. on input line 1451.
-LaTeX Info: Redefining \% on input line 1451.
-Package cleveref Info: loaded `spanish' language definitions on input line 1451.
+LaTeX Info: Redefining \. on input line 1465.
+LaTeX Info: Redefining \% on input line 1465.
+Package cleveref Info: loaded `spanish' language definitions on input line 1465.
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1355,13 +1367,13 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [61]
-Overfull \hbox (14.63324pt too wide) in paragraph at lines 1487--1488
+Overfull \hbox (14.63324pt too wide) in paragraph at lines 1501--1502
 [][] 
  []
 
-LaTeX Info: Redefining \. on input line 1490.
-LaTeX Info: Redefining \% on input line 1490.
-Package cleveref Info: loaded `spanish' language definitions on input line 1490.
+LaTeX Info: Redefining \. on input line 1504.
+LaTeX Info: Redefining \% on input line 1504.
+Package cleveref Info: loaded `spanish' language definitions on input line 1504.
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1372,11 +1384,11 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 [62]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\\' on input line 1508.
+(hyperref)                removing `\\' on input line 1522.
 
-LaTeX Info: Redefining \. on input line 1511.
-LaTeX Info: Redefining \% on input line 1511.
-Package cleveref Info: loaded `spanish' language definitions on input line 1511.
+LaTeX Info: Redefining \. on input line 1525.
+LaTeX Info: Redefining \% on input line 1525.
+Package cleveref Info: loaded `spanish' language definitions on input line 1525.
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1385,9 +1397,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [63]
-LaTeX Info: Redefining \. on input line 1532.
-LaTeX Info: Redefining \% on input line 1532.
-Package cleveref Info: loaded `spanish' language definitions on input line 1532.
+LaTeX Info: Redefining \. on input line 1546.
+LaTeX Info: Redefining \% on input line 1546.
+Package cleveref Info: loaded `spanish' language definitions on input line 1546.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1397,9 +1409,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [64]
-LaTeX Info: Redefining \. on input line 1559.
-LaTeX Info: Redefining \% on input line 1559.
-Package cleveref Info: loaded `spanish' language definitions on input line 1559.
+LaTeX Info: Redefining \. on input line 1573.
+LaTeX Info: Redefining \% on input line 1573.
+Package cleveref Info: loaded `spanish' language definitions on input line 1573.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1409,13 +1421,13 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [65]
-Overfull \hbox (44.06595pt too wide) in paragraph at lines 1567--1572
+Overfull \hbox (44.06595pt too wide) in paragraph at lines 1581--1586
 []\OT1/cmr/m/n/12 Como co-men-ta-ba Do-nald Knuth en su art^^S^^Pcu-lo[][][][][] [][][][][] [][]$\OT1/pcr/m/n/12 http : / / www . literateprogramming .
  []
 
-LaTeX Info: Redefining \. on input line 1579.
-LaTeX Info: Redefining \% on input line 1579.
-Package cleveref Info: loaded `spanish' language definitions on input line 1579.
+LaTeX Info: Redefining \. on input line 1593.
+LaTeX Info: Redefining \% on input line 1593.
+Package cleveref Info: loaded `spanish' language definitions on input line 1593.
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1424,23 +1436,23 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [66]
-Overfull \hbox (86.98315pt too wide) in paragraph at lines 1582--1586
+Overfull \hbox (86.98315pt too wide) in paragraph at lines 1596--1600
 [][]$\OT1/pcr/m/n/12 https : / / cacm . acm . org / magazines / 2011 / 11 / 138203-[]ocaml-[]for-[]the-[]masses /
  []
 
 
-Overfull \hbox (78.28316pt too wide) in paragraph at lines 1587--1590
+Overfull \hbox (78.28316pt too wide) in paragraph at lines 1601--1604
 [][]$\OT1/pcr/m/n/12 https : / / www . electronicdesign . com / technologies / embedded-[]revolution /
  []
 
 
-Overfull \hbox (210.8831pt too wide) in paragraph at lines 1587--1590
+Overfull \hbox (210.8831pt too wide) in paragraph at lines 1601--1604
 \OT1/pcr/m/n/12 article / 21795884 / contractdriven-[]programming-[]takes-[]specification-[]beyond-[]the-[]stone-[]age$[][] 
  []
 
-LaTeX Info: Redefining \. on input line 1602.
-LaTeX Info: Redefining \% on input line 1602.
-Package cleveref Info: loaded `spanish' language definitions on input line 1602.
+LaTeX Info: Redefining \. on input line 1616.
+LaTeX Info: Redefining \% on input line 1616.
+Package cleveref Info: loaded `spanish' language definitions on input line 1616.
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1451,11 +1463,11 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 [67]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\\' on input line 1620.
+(hyperref)                removing `\\' on input line 1634.
 
-LaTeX Info: Redefining \. on input line 1630.
-LaTeX Info: Redefining \% on input line 1630.
-Package cleveref Info: loaded `spanish' language definitions on input line 1630.
+LaTeX Info: Redefining \. on input line 1644.
+LaTeX Info: Redefining \% on input line 1644.
+Package cleveref Info: loaded `spanish' language definitions on input line 1644.
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1464,9 +1476,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [68]
-LaTeX Info: Redefining \. on input line 1664.
-LaTeX Info: Redefining \% on input line 1664.
-Package cleveref Info: loaded `spanish' language definitions on input line 1664.
+LaTeX Info: Redefining \. on input line 1678.
+LaTeX Info: Redefining \% on input line 1678.
+Package cleveref Info: loaded `spanish' language definitions on input line 1678.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1476,9 +1488,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [69]
-LaTeX Info: Redefining \. on input line 1710.
-LaTeX Info: Redefining \% on input line 1710.
-Package cleveref Info: loaded `spanish' language definitions on input line 1710.
+LaTeX Info: Redefining \. on input line 1724.
+LaTeX Info: Redefining \% on input line 1724.
+Package cleveref Info: loaded `spanish' language definitions on input line 1724.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1488,9 +1500,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [70]
-LaTeX Info: Redefining \. on input line 1751.
-LaTeX Info: Redefining \% on input line 1751.
-Package cleveref Info: loaded `spanish' language definitions on input line 1751.
+LaTeX Info: Redefining \. on input line 1765.
+LaTeX Info: Redefining \% on input line 1765.
+Package cleveref Info: loaded `spanish' language definitions on input line 1765.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1500,17 +1512,17 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [71]
-LaTeX Font Info:    Trying to load font information for TS1+pcr on input line 1755.
+LaTeX Font Info:    Trying to load font information for TS1+pcr on input line 1769.
  (c:/Users/jmurua/texlive/2023/texmf-dist/tex/latex/psnfss/ts1pcr.fd
 File: ts1pcr.fd 2001/06/04 font definitions for TS1/pcr.
 )
-Overfull \hbox (23.10416pt too wide) in paragraph at lines 1780--1781
+Overfull \hbox (23.10416pt too wide) in paragraph at lines 1794--1795
 []\OT1/cmr/m/n/12 SELECCI[]ON CON-DI-CIO-NAL de dis-tin-tos ca-mi-nos de eje-cu-ci^^Son, (IF, SWITCH,...) 
  []
 
-LaTeX Info: Redefining \. on input line 1805.
-LaTeX Info: Redefining \% on input line 1805.
-Package cleveref Info: loaded `spanish' language definitions on input line 1805.
+LaTeX Info: Redefining \. on input line 1819.
+LaTeX Info: Redefining \% on input line 1819.
+Package cleveref Info: loaded `spanish' language definitions on input line 1819.
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1519,9 +1531,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [72]
-LaTeX Info: Redefining \. on input line 1858.
-LaTeX Info: Redefining \% on input line 1858.
-Package cleveref Info: loaded `spanish' language definitions on input line 1858.
+LaTeX Info: Redefining \. on input line 1872.
+LaTeX Info: Redefining \% on input line 1872.
+Package cleveref Info: loaded `spanish' language definitions on input line 1872.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1531,14 +1543,14 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [73]
-<./imagenes/Paradigma de programacion - PROCEDURAL.png, id=1157, 1064.97874pt x 773.89125pt>
+<./imagenes/Paradigma de programacion - PROCEDURAL.png, id=1159, 1064.97874pt x 773.89125pt>
 File: ./imagenes/Paradigma de programacion - PROCEDURAL.png Graphic file (type png)
 <use ./imagenes/Paradigma de programacion - PROCEDURAL.png>
-Package pdftex.def Info: ./imagenes/Paradigma de programacion - PROCEDURAL.png  used on input line 1865.
+Package pdftex.def Info: ./imagenes/Paradigma de programacion - PROCEDURAL.png  used on input line 1879.
 (pdftex.def)             Requested size: 426.79134pt x 310.12964pt.
-LaTeX Info: Redefining \. on input line 1879.
-LaTeX Info: Redefining \% on input line 1879.
-Package cleveref Info: loaded `spanish' language definitions on input line 1879.
+LaTeX Info: Redefining \. on input line 1893.
+LaTeX Info: Redefining \% on input line 1893.
+Package cleveref Info: loaded `spanish' language definitions on input line 1893.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1548,9 +1560,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [74 <./imagenes/Paradigma de programacion - PROCEDURAL.png>]
-LaTeX Info: Redefining \. on input line 1929.
-LaTeX Info: Redefining \% on input line 1929.
-Package cleveref Info: loaded `spanish' language definitions on input line 1929.
+LaTeX Info: Redefining \. on input line 1943.
+LaTeX Info: Redefining \% on input line 1943.
+Package cleveref Info: loaded `spanish' language definitions on input line 1943.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1560,9 +1572,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [75]
-LaTeX Info: Redefining \. on input line 1965.
-LaTeX Info: Redefining \% on input line 1965.
-Package cleveref Info: loaded `spanish' language definitions on input line 1965.
+LaTeX Info: Redefining \. on input line 1979.
+LaTeX Info: Redefining \% on input line 1979.
+Package cleveref Info: loaded `spanish' language definitions on input line 1979.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1572,14 +1584,14 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [76]
-<./imagenes/Paradigma de programacion - ORIENTADO A OBJETO.png, id=1241, 1090.0725pt x 800.9925pt>
+<./imagenes/Paradigma de programacion - ORIENTADO A OBJETO.png, id=1243, 1090.0725pt x 800.9925pt>
 File: ./imagenes/Paradigma de programacion - ORIENTADO A OBJETO.png Graphic file (type png)
 <use ./imagenes/Paradigma de programacion - ORIENTADO A OBJETO.png>
-Package pdftex.def Info: ./imagenes/Paradigma de programacion - ORIENTADO A OBJETO.png  used on input line 1970.
+Package pdftex.def Info: ./imagenes/Paradigma de programacion - ORIENTADO A OBJETO.png  used on input line 1984.
 (pdftex.def)             Requested size: 426.79134pt x 313.60803pt.
-LaTeX Info: Redefining \. on input line 1992.
-LaTeX Info: Redefining \% on input line 1992.
-Package cleveref Info: loaded `spanish' language definitions on input line 1992.
+LaTeX Info: Redefining \. on input line 2006.
+LaTeX Info: Redefining \% on input line 2006.
+Package cleveref Info: loaded `spanish' language definitions on input line 2006.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1589,9 +1601,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [77 <./imagenes/Paradigma de programacion - ORIENTADO A OBJETO.png>]
-LaTeX Info: Redefining \. on input line 2045.
-LaTeX Info: Redefining \% on input line 2045.
-Package cleveref Info: loaded `spanish' language definitions on input line 2045.
+LaTeX Info: Redefining \. on input line 2059.
+LaTeX Info: Redefining \% on input line 2059.
+Package cleveref Info: loaded `spanish' language definitions on input line 2059.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1601,9 +1613,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [78]
-LaTeX Info: Redefining \. on input line 2097.
-LaTeX Info: Redefining \% on input line 2097.
-Package cleveref Info: loaded `spanish' language definitions on input line 2097.
+LaTeX Info: Redefining \. on input line 2111.
+LaTeX Info: Redefining \% on input line 2111.
+Package cleveref Info: loaded `spanish' language definitions on input line 2111.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1613,9 +1625,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [79]
-LaTeX Info: Redefining \. on input line 2152.
-LaTeX Info: Redefining \% on input line 2152.
-Package cleveref Info: loaded `spanish' language definitions on input line 2152.
+LaTeX Info: Redefining \. on input line 2166.
+LaTeX Info: Redefining \% on input line 2166.
+Package cleveref Info: loaded `spanish' language definitions on input line 2166.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1625,9 +1637,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [80]
-LaTeX Info: Redefining \. on input line 2183.
-LaTeX Info: Redefining \% on input line 2183.
-Package cleveref Info: loaded `spanish' language definitions on input line 2183.
+LaTeX Info: Redefining \. on input line 2197.
+LaTeX Info: Redefining \% on input line 2197.
+Package cleveref Info: loaded `spanish' language definitions on input line 2197.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1637,14 +1649,14 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [81]
-<./imagenes/Paradigma de programacion - FUNCIONAL.png, id=1442, 1075.01625pt x 733.74126pt>
+<./imagenes/Paradigma de programacion - FUNCIONAL.png, id=1444, 1075.01625pt x 733.74126pt>
 File: ./imagenes/Paradigma de programacion - FUNCIONAL.png Graphic file (type png)
 <use ./imagenes/Paradigma de programacion - FUNCIONAL.png>
-Package pdftex.def Info: ./imagenes/Paradigma de programacion - FUNCIONAL.png  used on input line 2204.
+Package pdftex.def Info: ./imagenes/Paradigma de programacion - FUNCIONAL.png  used on input line 2218.
 (pdftex.def)             Requested size: 426.79134pt x 291.29689pt.
-LaTeX Info: Redefining \. on input line 2207.
-LaTeX Info: Redefining \% on input line 2207.
-Package cleveref Info: loaded `spanish' language definitions on input line 2207.
+LaTeX Info: Redefining \. on input line 2221.
+LaTeX Info: Redefining \% on input line 2221.
+Package cleveref Info: loaded `spanish' language definitions on input line 2221.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1654,9 +1666,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [82]
-LaTeX Info: Redefining \. on input line 2232.
-LaTeX Info: Redefining \% on input line 2232.
-Package cleveref Info: loaded `spanish' language definitions on input line 2232.
+LaTeX Info: Redefining \. on input line 2246.
+LaTeX Info: Redefining \% on input line 2246.
+Package cleveref Info: loaded `spanish' language definitions on input line 2246.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1666,14 +1678,14 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [83 <./imagenes/Paradigma de programacion - FUNCIONAL.png>]
-<./imagenes/encapsulacion.png, id=1481, 161.60374pt x 352.31625pt>
+<./imagenes/encapsulacion.png, id=1483, 161.60374pt x 352.31625pt>
 File: ./imagenes/encapsulacion.png Graphic file (type png)
 <use ./imagenes/encapsulacion.png>
-Package pdftex.def Info: ./imagenes/encapsulacion.png  used on input line 2279.
+Package pdftex.def Info: ./imagenes/encapsulacion.png  used on input line 2293.
 (pdftex.def)             Requested size: 129.28316pt x 281.85338pt.
-LaTeX Info: Redefining \. on input line 2281.
-LaTeX Info: Redefining \% on input line 2281.
-Package cleveref Info: loaded `spanish' language definitions on input line 2281.
+LaTeX Info: Redefining \. on input line 2295.
+LaTeX Info: Redefining \% on input line 2295.
+Package cleveref Info: loaded `spanish' language definitions on input line 2295.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1683,9 +1695,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [84]
-LaTeX Info: Redefining \. on input line 2283.
-LaTeX Info: Redefining \% on input line 2283.
-Package cleveref Info: loaded `spanish' language definitions on input line 2283.
+LaTeX Info: Redefining \. on input line 2297.
+LaTeX Info: Redefining \% on input line 2297.
+Package cleveref Info: loaded `spanish' language definitions on input line 2297.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1695,14 +1707,14 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [85 <./imagenes/encapsulacion.png>]
-<./imagenes/encapsulacion en paradigma orientado a objeto.png, id=1512, 349.305pt x 511.9125pt>
+<./imagenes/encapsulacion en paradigma orientado a objeto.png, id=1514, 349.305pt x 511.9125pt>
 File: ./imagenes/encapsulacion en paradigma orientado a objeto.png Graphic file (type png)
 <use ./imagenes/encapsulacion en paradigma orientado a objeto.png>
-Package pdftex.def Info: ./imagenes/encapsulacion en paradigma orientado a objeto.png  used on input line 2290.
+Package pdftex.def Info: ./imagenes/encapsulacion en paradigma orientado a objeto.png  used on input line 2304.
 (pdftex.def)             Requested size: 349.30414pt x 511.91125pt.
-LaTeX Info: Redefining \. on input line 2292.
-LaTeX Info: Redefining \% on input line 2292.
-Package cleveref Info: loaded `spanish' language definitions on input line 2292.
+LaTeX Info: Redefining \. on input line 2306.
+LaTeX Info: Redefining \% on input line 2306.
+Package cleveref Info: loaded `spanish' language definitions on input line 2306.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1712,24 +1724,24 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [86 <./imagenes/encapsulacion en paradigma orientado a objeto.png>]
-<./imagenes/encapsulacion en paradigma funcional.png, id=1518, 331.2375pt x 390.70969pt>
+<./imagenes/encapsulacion en paradigma funcional.png, id=1520, 331.2375pt x 390.70969pt>
 File: ./imagenes/encapsulacion en paradigma funcional.png Graphic file (type png)
 <use ./imagenes/encapsulacion en paradigma funcional.png>
-Package pdftex.def Info: ./imagenes/encapsulacion en paradigma funcional.png  used on input line 2295.
+Package pdftex.def Info: ./imagenes/encapsulacion en paradigma funcional.png  used on input line 2309.
 (pdftex.def)             Requested size: 331.23668pt x 390.70872pt.
-<./imagenes/encapsulacion en cola de mensajes.png, id=1519, 1206.5075pt x 502.87875pt>
+<./imagenes/encapsulacion en cola de mensajes.png, id=1521, 1206.5075pt x 502.87875pt>
 File: ./imagenes/encapsulacion en cola de mensajes.png Graphic file (type png)
 <use ./imagenes/encapsulacion en cola de mensajes.png>
-Package pdftex.def Info: ./imagenes/encapsulacion en cola de mensajes.png  used on input line 2299.
+Package pdftex.def Info: ./imagenes/encapsulacion en cola de mensajes.png  used on input line 2313.
 (pdftex.def)             Requested size: 426.79134pt x 177.88248pt.
 
-Overfull \hbox (29.3747pt too wide) in paragraph at lines 2299--2300
+Overfull \hbox (29.3747pt too wide) in paragraph at lines 2313--2314
 [][] 
  []
 
-LaTeX Info: Redefining \. on input line 2307.
-LaTeX Info: Redefining \% on input line 2307.
-Package cleveref Info: loaded `spanish' language definitions on input line 2307.
+LaTeX Info: Redefining \. on input line 2321.
+LaTeX Info: Redefining \% on input line 2321.
+Package cleveref Info: loaded `spanish' language definitions on input line 2321.
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1738,19 +1750,19 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [87 <./imagenes/encapsulacion en paradigma funcional.png> <./imagenes/encapsulacion en cola de mensajes.png>]
-<./imagenes/arquitectura - ball of mud.png, id=1527, 248.127pt x 180.675pt>
+<./imagenes/arquitectura - ball of mud.png, id=1529, 248.127pt x 180.675pt>
 File: ./imagenes/arquitectura - ball of mud.png Graphic file (type png)
 <use ./imagenes/arquitectura - ball of mud.png>
-Package pdftex.def Info: ./imagenes/arquitectura - ball of mud.png  used on input line 2322.
+Package pdftex.def Info: ./imagenes/arquitectura - ball of mud.png  used on input line 2336.
 (pdftex.def)             Requested size: 213.39566pt x 155.38573pt.
-<./imagenes/arquitectura - monolito.png, id=1528, 259.56975pt x 343.88475pt>
+<./imagenes/arquitectura - monolito.png, id=1530, 259.56975pt x 343.88475pt>
 File: ./imagenes/arquitectura - monolito.png Graphic file (type png)
 <use ./imagenes/arquitectura - monolito.png>
-Package pdftex.def Info: ./imagenes/arquitectura - monolito.png  used on input line 2332.
+Package pdftex.def Info: ./imagenes/arquitectura - monolito.png  used on input line 2346.
 (pdftex.def)             Requested size: 213.39566pt x 282.71669pt.
-LaTeX Info: Redefining \. on input line 2333.
-LaTeX Info: Redefining \% on input line 2333.
-Package cleveref Info: loaded `spanish' language definitions on input line 2333.
+LaTeX Info: Redefining \. on input line 2347.
+LaTeX Info: Redefining \% on input line 2347.
+Package cleveref Info: loaded `spanish' language definitions on input line 2347.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1760,14 +1772,14 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [88 <./imagenes/arquitectura - ball of mud.png>]
-<./imagenes/arquitectura - distribuido.png, id=1537, 570.933pt x 275.22826pt>
+<./imagenes/arquitectura - distribuido.png, id=1539, 570.933pt x 275.22826pt>
 File: ./imagenes/arquitectura - distribuido.png Graphic file (type png)
 <use ./imagenes/arquitectura - distribuido.png>
-Package pdftex.def Info: ./imagenes/arquitectura - distribuido.png  used on input line 2341.
+Package pdftex.def Info: ./imagenes/arquitectura - distribuido.png  used on input line 2355.
 (pdftex.def)             Requested size: 426.79134pt x 205.74873pt.
-LaTeX Info: Redefining \. on input line 2350.
-LaTeX Info: Redefining \% on input line 2350.
-Package cleveref Info: loaded `spanish' language definitions on input line 2350.
+LaTeX Info: Redefining \. on input line 2364.
+LaTeX Info: Redefining \% on input line 2364.
+Package cleveref Info: loaded `spanish' language definitions on input line 2364.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1777,9 +1789,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [89 <./imagenes/arquitectura - monolito.png> <./imagenes/arquitectura - distribuido.png>]
-LaTeX Info: Redefining \. on input line 2374.
-LaTeX Info: Redefining \% on input line 2374.
-Package cleveref Info: loaded `spanish' language definitions on input line 2374.
+LaTeX Info: Redefining \. on input line 2388.
+LaTeX Info: Redefining \% on input line 2388.
+Package cleveref Info: loaded `spanish' language definitions on input line 2388.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1789,9 +1801,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [90]
-LaTeX Info: Redefining \. on input line 2418.
-LaTeX Info: Redefining \% on input line 2418.
-Package cleveref Info: loaded `spanish' language definitions on input line 2418.
+LaTeX Info: Redefining \. on input line 2432.
+LaTeX Info: Redefining \% on input line 2432.
+Package cleveref Info: loaded `spanish' language definitions on input line 2432.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1801,9 +1813,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [91]
-LaTeX Info: Redefining \. on input line 2446.
-LaTeX Info: Redefining \% on input line 2446.
-Package cleveref Info: loaded `spanish' language definitions on input line 2446.
+LaTeX Info: Redefining \. on input line 2460.
+LaTeX Info: Redefining \% on input line 2460.
+Package cleveref Info: loaded `spanish' language definitions on input line 2460.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1813,9 +1825,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [92]
-LaTeX Info: Redefining \. on input line 2464.
-LaTeX Info: Redefining \% on input line 2464.
-Package cleveref Info: loaded `spanish' language definitions on input line 2464.
+LaTeX Info: Redefining \. on input line 2478.
+LaTeX Info: Redefining \% on input line 2478.
+Package cleveref Info: loaded `spanish' language definitions on input line 2478.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1825,9 +1837,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [93]
-LaTeX Info: Redefining \. on input line 2489.
-LaTeX Info: Redefining \% on input line 2489.
-Package cleveref Info: loaded `spanish' language definitions on input line 2489.
+LaTeX Info: Redefining \. on input line 2503.
+LaTeX Info: Redefining \% on input line 2503.
+Package cleveref Info: loaded `spanish' language definitions on input line 2503.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1837,9 +1849,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [94]
-LaTeX Info: Redefining \. on input line 2512.
-LaTeX Info: Redefining \% on input line 2512.
-Package cleveref Info: loaded `spanish' language definitions on input line 2512.
+LaTeX Info: Redefining \. on input line 2526.
+LaTeX Info: Redefining \% on input line 2526.
+Package cleveref Info: loaded `spanish' language definitions on input line 2526.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1849,9 +1861,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [95]
-LaTeX Info: Redefining \. on input line 2536.
-LaTeX Info: Redefining \% on input line 2536.
-Package cleveref Info: loaded `spanish' language definitions on input line 2536.
+LaTeX Info: Redefining \. on input line 2550.
+LaTeX Info: Redefining \% on input line 2550.
+Package cleveref Info: loaded `spanish' language definitions on input line 2550.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1861,9 +1873,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [96]
-LaTeX Info: Redefining \. on input line 2565.
-LaTeX Info: Redefining \% on input line 2565.
-Package cleveref Info: loaded `spanish' language definitions on input line 2565.
+LaTeX Info: Redefining \. on input line 2579.
+LaTeX Info: Redefining \% on input line 2579.
+Package cleveref Info: loaded `spanish' language definitions on input line 2579.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1873,9 +1885,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [97]
-LaTeX Info: Redefining \. on input line 2589.
-LaTeX Info: Redefining \% on input line 2589.
-Package cleveref Info: loaded `spanish' language definitions on input line 2589.
+LaTeX Info: Redefining \. on input line 2603.
+LaTeX Info: Redefining \% on input line 2603.
+Package cleveref Info: loaded `spanish' language definitions on input line 2603.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1885,9 +1897,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [98]
-LaTeX Info: Redefining \. on input line 2593.
-LaTeX Info: Redefining \% on input line 2593.
-Package cleveref Info: loaded `spanish' language definitions on input line 2593.
+LaTeX Info: Redefining \. on input line 2607.
+LaTeX Info: Redefining \% on input line 2607.
+Package cleveref Info: loaded `spanish' language definitions on input line 2607.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1899,18 +1911,18 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 [99] [100
 
 ]
-Overfull \hbox (2.34296pt too wide) in paragraph at lines 2625--2627
+Overfull \hbox (2.34296pt too wide) in paragraph at lines 2639--2641
 []\OT1/cmr/m/n/12 resumen ex-tra-ido del li-bro ``Ex-tre-me Pro-gram-ming. Poc-ket Gui-de'', O'Reilly [][]$\OT1/pcr/m/n/12 https :
  []
 
 
-Overfull \hbox (92.60844pt too wide) in paragraph at lines 2625--2627
+Overfull \hbox (92.60844pt too wide) in paragraph at lines 2639--2641
 \OT1/pcr/m/n/12 / / www . oreilly . com / library / view / extreme-[]programming-[]pocket / 9781449399849/$[][] 
  []
 
-LaTeX Info: Redefining \. on input line 2644.
-LaTeX Info: Redefining \% on input line 2644.
-Package cleveref Info: loaded `spanish' language definitions on input line 2644.
+LaTeX Info: Redefining \. on input line 2658.
+LaTeX Info: Redefining \% on input line 2658.
+Package cleveref Info: loaded `spanish' language definitions on input line 2658.
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1923,9 +1935,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 Package caption Warning: Unused \captionsetup[verbatim] on input line 74.
 See the caption package documentation for explanation.
 
-LaTeX Info: Redefining \. on input line 2666.
-LaTeX Info: Redefining \% on input line 2666.
-Package cleveref Info: loaded `spanish' language definitions on input line 2666.
+LaTeX Info: Redefining \. on input line 2680.
+LaTeX Info: Redefining \% on input line 2680.
+Package cleveref Info: loaded `spanish' language definitions on input line 2680.
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1946,18 +1958,18 @@ Package rerunfilecheck Info: File `Proyecto_Software.out' has not changed.
 (rerunfilecheck)             Checksum: FA5EC1852A8B9E5ECA298AB4CAD869F3;26161.
  ) 
 Here is how much of TeX's memory you used:
- 18780 strings out of 475237
- 317457 string characters out of 5762068
+ 18798 strings out of 475237
+ 318532 string characters out of 5762068
  2207238 words of memory out of 5000000
- 39048 multiletter control sequences out of 15000+600000
+ 39066 multiletter control sequences out of 15000+600000
  572559 words of font info for 91 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  75i,13n,79p,1009b,2535s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/Users/jmurua/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb><c:/Users/jmurua/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><c:/Users/jmurua/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><c:/Users/jmurua/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><c:/Users/jmurua/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/Users/jmurua/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><c:/Users/jmurua/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb><c:/Users/jmurua/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><c:/Users/jmurua/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb><c:/Users/jmurua/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><c:/Users/jmurua/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/Users/jmurua/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmti12.pfb><c:/Users/jmurua/texlive/2023/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb><c:/Users/jmurua/texlive/2023/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb>
-Output written on Proyecto_Software.pdf (103 pages, 1693802 bytes).
+Output written on Proyecto_Software.pdf (103 pages, 1739477 bytes).
 PDF statistics:
- 1871 PDF objects out of 2073 (max. 8388607)
+ 1873 PDF objects out of 2073 (max. 8388607)
  1671 compressed objects within 17 object streams
  760 named destinations out of 1000 (max. 500000)
- 916 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 926 words of extra memory for PDF output out of 10000 (max. 10000000)
 
